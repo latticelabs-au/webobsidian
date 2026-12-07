@@ -50,10 +50,12 @@ changes. The format is loosely based on [Keep a Changelog](https://keepachangelo
   dropped. The settings API refuses such a value with a 400.
 
 ### Security
-- Dependency upgrades clear every critical and high `npm audit` advisory, including the
-  majors simple-git 4, zod 4, Electron 43 and electron-builder 26, plus vitest 4.1 and vite 6
-  for development. The remaining moderate and low advisories each need a breaking major or a
-  non-semver override.
+- Dependency upgrades clear every critical `npm audit` advisory and every high one except
+  node-tar's, including the majors simple-git 4, zod 4, Electron 43 and electron-builder 26,
+  plus vitest 4.1 and vite 6 for development. node-tar is used only by electron-builder and
+  node-gyp while packaging the desktop app. It moves to 7.5.24, the last 7.x, but 20 advisories
+  (19 high) are fixed only in tar 8.0.0 or 8.0.2, and both tools still require tar 7. The
+  remaining moderate and low advisories each need a breaking major or a non-semver override.
 
 ## Highlights by PRD revision
 
