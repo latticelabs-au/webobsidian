@@ -55,8 +55,8 @@ changes. The format is loosely based on [Keep a Changelog](https://keepachangelo
   plus vitest 4.1 and vite 6 for development. node-tar is used only by electron-builder and
   node-gyp while packaging the desktop app. It moves to 7.5.24, the last 7.x, but its other
   advisories (22 on 16 Dec 2026, 21 of them high) are fixed only in tar 8.0.0 or later, and both
-  tools still require tar 7. The
-  remaining moderate and low advisories each need a breaking major or a non-semver override.
+  tools still require tar 7. The remaining moderate and low advisories each need a breaking
+  major or a non-semver override.
 
 ## Highlights by PRD revision
 
