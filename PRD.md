@@ -170,7 +170,7 @@
 ### 2.1 Tech stack
 | Layer | Choice | Why |
 |-------|----------|-------|
-| Backend | Node 20+, Express, TypeScript | One language throughout, a rich git/markdown ecosystem |
+| Backend | Node 22+, Express, TypeScript | One language throughout, a rich git/markdown ecosystem |
 | Frontend | React + Vite + TypeScript | Fast builds, SPA |
 | Editor | CodeMirror 6 | Obsidian's own editing engine |
 | Markdown | unified/remark + rehype | Safe rendering, plugin support |
