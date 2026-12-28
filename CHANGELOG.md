@@ -57,6 +57,9 @@ changes. The format is loosely based on [Keep a Changelog](https://keepachangelo
   advisories (22 on 16 Dec 2026, 21 of them high) are fixed only in tar 8.0.0 or later, and both
   tools still require tar 7. The remaining moderate and low advisories each need a breaking
   major or a non-semver override.
+- The HTML parser behind note rendering and public share pages moves to parse5 8.1.1 (through
+  hast-util-raw 9.2.2), which fixes a crash and several slow-parse inputs. Line breaks inside
+  rendered tables now stay in the table instead of moving in front of it.
 
 ## Highlights by PRD revision
 
