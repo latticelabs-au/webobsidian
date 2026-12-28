@@ -1,7 +1,10 @@
 # PRD: WebObsidian
 
 > Product Requirements Document
-> Version: 1.6 · Updated: 2026-07-27 · Status: Draft
+> Version: 1.7 · Updated: 2026-12-28 · Status: Draft
+> Changelog 1.7 (section 2.1, tech stack): the backend needs **Node 22.12 or later** (was Node 20+), because the
+> dependency security upgrades (Electron 43 and electron-builder 26 in the desktop workspace) require it. No
+> feature or architecture change.
 > Changelog 1.6 (FR-15: native OIDC single sign-on, requested by the user): adds **FR-15**, signing in with an
 > external **OpenID Connect** identity provider instead of (or beside) the master password. The entire
 > authorization-code flow runs **server side**: the browser hits `GET /auth/oidc/login`, the server discovers the
@@ -170,7 +173,7 @@
 ### 2.1 Tech stack
 | Layer | Choice | Why |
 |-------|----------|-------|
-| Backend | Node 22+, Express, TypeScript | One language throughout, a rich git/markdown ecosystem |
+| Backend | Node 22.12+, Express, TypeScript | One language throughout, a rich git/markdown ecosystem |
 | Frontend | React + Vite + TypeScript | Fast builds, SPA |
 | Editor | CodeMirror 6 | Obsidian's own editing engine |
 | Markdown | unified/remark + rehype | Safe rendering, plugin support |
